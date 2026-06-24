@@ -892,7 +892,7 @@ function MagneticCTASection() {
             href="tel:+916369933795"
             className="text-neutral-400 hover:text-white text-xs font-bold uppercase tracking-wider border-b border-neutral-800 pb-1 hover:border-white transition-colors"
           >
-            Call: +91 63699 33795
+            Call: +91 63699 33795 | +91 9344193184
           </a>
         </div>
       </div>
